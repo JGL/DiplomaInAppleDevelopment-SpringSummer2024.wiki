@@ -38,12 +38,6 @@ A complete language reference is also available: [The Swift Programming Language
 
 [The Apple Developer Video homepage](https://developer.apple.com/videos/) - over a decade of videos from Apple's annual WorldWide Developer's Conference (WWDC or dubdubs). So many brilliant videos and tutorials here.
 
-* The [Build an iOS app with SwiftUI tutorial from Swift.org](https://www.swift.org/getting-started/swiftui/) is a great place to start.
-* The [Develop Apps for iOS](https://developer.apple.com/tutorials/app-dev-training) tutorial from Apple. "Learn the basics of Xcode, SwiftUI, and UIKit to create compelling iOS apps".
-* The [SwiftUI Concepts tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
-* The [Exploring SwiftUI Sample Apps tutorial](https://developer.apple.com/tutorials/sample-apps) from Apple. "Explore these SwiftUI samples using Swift Playgrounds on iPad or in Xcode to learn about defining user interfaces, responding to user interactions, and managing data flow".
-* The [Introducing SwiftUI tutorial](https://developer.apple.com/tutorials/swiftui) from Apple. "SwiftUI is a modern way to declare user interfaces for any Apple platform. Create beautiful, dynamic apps faster than ever before".
-
 A [complete list of all the technologies that Apple support - aka all the different official libraries of code that you can use to make software for any of the Apple platforms](https://developer.apple.com/documentation/technologies).
 
 A [page of free machine learning models to use with Core ML](https://developer.apple.com/machine-learning/models/). [All the Machine Learning Resources on Apple Developer](https://developer.apple.com/machine-learning/).
