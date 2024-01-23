@@ -1,6 +1,6 @@
 ## Coding Two: Further Apple Frameworks
 
-We'll also be continuing our work through the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/), by working on the final book in the series of three, "Develop in Swift Data Collections"
+We'll start by continuing our work through the [Apple Develop in Swift Curriculum](https://www.apple.com/uk/education/higher-education/app-development/), by working on the final book in the series of three, "Develop in Swift Data Collections"
 
 * [Download the Develop in Swift Data Collections for Xcode 13 Student Guide](https://apple.co/developinswiftdatacollections)
 * [Download the Develop in Swift Data Collections for Xcode 13 Educator aka Teacher Guide](https://apple.co/developinswiftdatacollectionstg)
