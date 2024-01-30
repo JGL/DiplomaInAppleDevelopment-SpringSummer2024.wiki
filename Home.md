@@ -54,7 +54,7 @@ The [Apple Developer resources site](https://developer.apple.com/design/resource
 
 * [Prototyping: Fake It Till You Make It](https://developer.apple.com/videos/play/wwdc2014/223/)
 * [60 Second Prototyping](https://developer.apple.com/videos/play/wwdc2017/818/)
-* [Prototyping for AR](https://developer.apple.com/videos/play/wwdc2018/808/)
+* [Prototyping for AR](https://developer.apple.com/videos/play/wwdc2018/808/) - seems to have been deleted by Apple. )-;
 
 The [App Design Workbook](https://education-static.apple.com/coding-club-kit/appworkbook.key) is an [Apple Keynote](https://www.apple.com/uk/keynote/) file, created by Apple designed to take you through the process of designing and prototyping an app for iOS.
 
