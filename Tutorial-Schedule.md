@@ -58,7 +58,6 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Matilda Wise
 5. 1230-1250: Amba Jackson
 
-
 ## Week 8 - Monday 22nd April 2024 (week 17 of 52)
 
 1. 1030-1050: Rianna Chambers
@@ -75,7 +74,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Matilda Wise
 5. 1230-1250: Amba Jackson
 
-## Week 10 - Monday 13th May 2024 (week 20 of 52)
+## Week 10 - Monday 6th May 2024 (week 19 of 52)
 
 1. 1030-1050: Rianna Chambers
 2. 1100-1120: Cynthia Ibeawuchi
@@ -83,7 +82,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Paul Richardson
 5. 1230-1250: Moritz Ryser
 
-## Week 11 - Monday 20th May 2024 (week 21 of 52)
+## Week 11 - Monday 13th May 2024 (week 20 of 52)
 
 1. 1030-1050: Iara Cardeira
 2. 1100-1120: Eddie Cranmer
@@ -91,7 +90,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Matilda Wise
 5. 1230-1250: Amba Jackson
 
-## Week 12 - Monday 3rd June 2024 (week 23 of 52)
+## Week 12 - Monday 27th May 2024 (week 22 of 52)
 
 1. 1030-1050: Rianna Chambers
 2. 1100-1120: Cynthia Ibeawuchi
@@ -99,10 +98,18 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Paul Richardson
 5. 1230-1250: Moritz Ryser
 
-## Week 13 - Monday 10th June 2024 (week 24 of 52)
+## Week 13 - Monday 3rd June 2024 (week 23 of 52)
 
 1. 1030-1050: Iara Cardeira
 2. 1100-1120: Eddie Cranmer
 3. 1130-1150: Weronika Falinska
 4. 1200-1220: Matilda Wise
 5. 1230-1250: Amba Jackson
+
+## Week 14 - Monday 10th June 2024 (week 24 of 52)
+
+1. 1030-1050: Rianna Chambers
+2. 1100-1120: Cynthia Ibeawuchi
+3. 1130-1150: Melody Hawes
+4. 1200-1220: Paul Richardson
+5. 1230-1250: Moritz Ryser
