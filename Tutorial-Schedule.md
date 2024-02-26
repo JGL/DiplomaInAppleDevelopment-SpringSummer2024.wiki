@@ -18,7 +18,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 4. 1200-1220: Paul Richardson
 5. 1230-1250: Moritz Ryser
 
-## Week 3 - Monday 26th October 2023 (week 9 of 52)
+## Week 3 - Monday 26th February 2023 (week 9 of 52)
 
 1. 1030-1050: Iara Cardeira
 2. 1100-1120: Eddie Cranmer
