@@ -82,7 +82,7 @@ NO TUTORIALS ON MONDAY 6TH MAY - BANK HOLIDAY!
 2. 1100-1120: Cynthia Ibeawuchi
 3. 1130-1150: Melody Hawes
 4. 1200-1220: Paul Richardson
-5. 1230-1250: Moritz Ryser
+5. 1230-1250: Amba Jackson
 
 NO TUTORIALS ON MONDAY 20TH MAY - JOEL IN MELBOURNE! 🦘🐨🇦🇺
 NO TUTORIALS ON MONDAY 27TH MAY - BANK HOLIDAY!
@@ -93,7 +93,7 @@ NO TUTORIALS ON MONDAY 27TH MAY - BANK HOLIDAY!
 2. 1100-1120: Eddie Cranmer
 3. 1130-1150: Weronika Falinska
 4. 1200-1220: Matilda Wise
-5. 1230-1250: Amba Jackson
+5. 1230-1250: Moritz Ryser
 
 ##  Week 12 - Monday 10th June 2024 (week 24 of 52)
 
