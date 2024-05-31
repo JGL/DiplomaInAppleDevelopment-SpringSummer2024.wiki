@@ -101,4 +101,4 @@ NO TUTORIALS ON MONDAY 27TH MAY - BANK HOLIDAY!
 2. 1100-1120: Cynthia Ibeawuchi
 3. 1130-1150: Melody Hawes
 4. 1200-1220: Paul Richardson
-5. 1230-1250: Moritz Ryser
+5. 1230-1250: Amba Jackson
