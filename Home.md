@@ -1,4 +1,4 @@
-# Welcome to the Creative Coding Institute's 2023/2024 Diploma in Apple Development Block 2 wiki
+# Welcome to the Creative Computing Institute's 2023/2024 Diploma in Apple Development Block 2 wiki
 
 ## Internal Resources
 
